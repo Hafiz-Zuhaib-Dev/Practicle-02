@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+    <!-- Aos CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>Bootstrap Practicle</title>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <header class="position-sticky top-0 z-3">
+        <nav class="navbar navbar-expand-lg bg-dark navbar-dark py-3">
+            <div class="container">
+                <a class="navbar-brand" href="#">Feane</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active mx-3" aria-current="page" href="#heroSection">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active mx-3" aria-current="page" href="#aboutSection">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active mx-3" aria-current="page" href="#menu">Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active mx-3" aria-current="page" href="#contactSection">Book Table</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex">
+                        <button class="btn btn-warning text-white rounded-5 px-4 py-2 w-100 w-md-0">Order
+                            Online</button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="heroSection">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-md-6">
+                        <div class="heroContent" data-aos="fade-right">
+                            <h1>Fast Food Restaurant</h1>
+                            <h1>Fast Food Restaurant</h1>
+                            <p>
+                                Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia
+                                laborum
+                                quam quisquam esse error unde. Tempora ex doloremque, labore, sunt repellat dolore, iste
+                                magni quos nihil ducimus libero ipsam.
+                            </p>
+                            <button class="btn btn-warning text-white rounded-5 px-5 py-2">Order Online</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End of Hero Section -->
+
+        <!-- Sales Section -->
+        <section id="salesSection">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-md-6 mb-3 mb-md-0">
+                        <div class="salesCard" data-aos="fade-up-right">
+                            <div class="img-wrapper">
+                                <img src="./images/o1.jpg" alt="Our Sales" class="img-fluid salesImg">
+                            </div>
+                            <div class="salesCardContent">
+                                <h5>Tasty Thursdays</h5>
+                                <h6>20% <sub style="font-size: 1rem;">Off</sub></h6>
+                                <button class="btn btn-warning text-white rounded-5 px-5 py-2">Order Online</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="salesCard" data-aos="fade-up-left">
+                            <div class="img-wrapper">
+                                <img src="./images/o1.jpg" alt="Our Sales" class="img-fluid salesImg">
+                            </div>
+                            <div class="salesCardContent">
+                                <h5>Pizza Days</h5>
+                                <h6>15% <sub style="font-size: 1rem;">Off</sub></h6>
+                                <button class="btn btn-warning text-white rounded-5 px-5 py-2">Order Online</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End of Sales -->
+
+        <!-- Menu Section -->
+        <section id="menu" class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="text-center menuContent">
+                            <h1 data-aos="fade-up">Our Menu</h1>
+                            <div class="buttons" data-aos="fade-up">
+                                <button class="btn active">All</button>
+                                <button class="btn">Burger</button>
+                                <button class="btn">Pizza</button>
+                                <button class="btn">Pasta</button>
+                                <button class="btn">Fries</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row py-5">
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="menuCard" data-aos="zoom-in">
+                            <div class="menu-img-wrapper">
+                                <img src="./images/f1.png" class="card-img-top" alt="Pizza">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Delicious Pizza</h5>
+                                <p class="card-text">
+                                    Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                    voluptatem repellendus sed eaque
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <p>$20</p>
+                                    <div class="bg-warning text-center p-2 rounded-circle mb-3">
+                                        <i class="fa-solid fa-cart-shopping m-0 p-0"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="menuCard" data-aos="zoom-in">
+                            <div class="menu-img-wrapper">
+                                <img src="./images/f2.png" class="card-img-top" alt="Pizza">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Delicious Burger</h5>
+                                <p class="card-text">
+                                    Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                    voluptatem repellendus sed eaque
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <p>$15</p>
+                                    <div class="bg-warning text-center p-2 rounded-circle mb-3">
+                                        <i class="fa-solid fa-cart-shopping m-0 p-0"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="menuCard" data-aos="zoom-in">
+                            <div class="menu-img-wrapper">
+                                <img src="./images/f3.png" class="card-img-top" alt="Pizza">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Delicious Pizza</h5>
+                                <p class="card-text">
+                                    Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                    voluptatem repellendus sed eaque
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <p>$17</p>
+                                    <div class="bg-warning text-center p-2 rounded-circle mb-3">
+                                        <i class="fa-solid fa-cart-shopping m-0 p-0"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="menuCard" data-aos="zoom-in">
+                            <div class="menu-img-wrapper">
+                                <img src="./images/f4.png" class="card-img-top" alt="Pizza">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Delicious Pasta</h5>
+                                <p class="card-text">
+                                    Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                    voluptatem repellendus sed eaque
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <p>$18</p>
+                                    <div class="bg-warning text-center p-2 rounded-circle mb-3">
+                                        <i class="fa-solid fa-cart-shopping m-0 p-0"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="menuCard" data-aos="zoom-in">
+                            <div class="menu-img-wrapper">
+                                <img src="./images/f5.png" class="card-img-top" alt="Pizza">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">French Fries</h5>
+                                <p class="card-text">
+                                    Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                    voluptatem repellendus sed eaque
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <p>$10</p>
+                                    <div class="bg-warning text-center p-2 rounded-circle mb-3">
+                                        <i class="fa-solid fa-cart-shopping m-0 p-0"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="menuCard" data-aos="zoom-in">
+                            <div class="menu-img-wrapper">
+                                <img src="./images/f6.png" class="card-img-top" alt="Pizza">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Delicious Pizza</h5>
+                                <p class="card-text">
+                                    Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                    voluptatem repellendus sed eaque
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <p>$15</p>
+                                    <div class="bg-warning text-center p-2 rounded-circle mb-3">
+                                        <i class="fa-solid fa-cart-shopping m-0 p-0"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="menuCard" data-aos="zoom-in">
+                            <div class="menu-img-wrapper">
+                                <img src="./images/f7.png" class="card-img-top" alt="Pizza">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Delicious Pizza</h5>
+                                <p class="card-text">
+                                    Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                    voluptatem repellendus sed eaque
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <p>$12</p>
+                                    <div class="bg-warning text-center p-2 rounded-circle mb-3">
+                                        <i class="fa-solid fa-cart-shopping m-0 p-0"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="menuCard" data-aos="zoom-in">
+                            <div class="menu-img-wrapper">
+                                <img src="./images/f8.png" class="card-img-top" alt="Pizza">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Delicious Pizza</h5>
+                                <p class="card-text">
+                                    Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                    voluptatem repellendus sed eaque
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <p>$14</p>
+                                    <div class="bg-warning text-center p-2 rounded-circle mb-3">
+                                        <i class="fa-solid fa-cart-shopping m-0 p-0"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="menuCard" data-aos="zoom-in">
+                            <div class="menu-img-wrapper">
+                                <img src="./images/f9.png" class="card-img-top" alt="Pizza">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Delicious Pizza</h5>
+                                <p class="card-text">
+                                    Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                    voluptatem repellendus sed eaque
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <p>$10</p>
+                                    <div class="bg-warning text-center p-2 rounded-circle mb-3">
+                                        <i class="fa-solid fa-cart-shopping m-0 p-0"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-center mt-4">
+                        <button class="btn btn-warning text-white rounded-5 px-5 py-2" data-aos="fade-up">View More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End of Menu Section -->
+
+        <!-- About Section -->
+        <section id="aboutSection" class="py-5">
+            <div class="container">
+                <div class="row d-flex flex-column-reverse flex-md-row">
+                    <div class="col-12 col-md-6 p-5"  data-aos="fade-right">
+                        <img src="./images/about-img.png" alt="About Image" class="img-fluid">
+                    </div>
+                    <div class="col-12 col-md-6 d-flex justify-content-center align-items-center text-white">
+                        <div class="aboutContent" data-aos="fade-left">
+                            <h1>We Are Feane</h1>
+                            <p>
+                                There are many variations of passages of Lorem Ipsum available, but the majority have
+                                suffered alteration in some form, by injected humour, or randomised words which don't
+                                look
+                                even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to
+                                be
+                                sure there isn't anything embarrassing hidden in the middle of text. All
+                            </p>
+                            <button class="btn btn-warning text-white rounded-5 px-5 py-2 mt-2">Read More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End of About Section -->
+
+        <!-- Contact Section -->
+        <section id="contactSection" class="py-5">
+            <div class="container">
+                <div class="row">
+                    <h1 data-aos="fade-up">Book A Table</h1>
+                    <div class="col-12 col-md-6 mb-4 mb-md-0">
+                        <div class="form" data-aos="fade-right">
+                            <input type="text" placeholder="Your Name">
+                            <input type="text" placeholder="Phone Number">
+                            <input type="text" placeholder="Your Email">
+                            <input type="text" placeholder="Your Email">
+                            <input type="date">
+                            <button class="btn btn-warning text-white rounded-5 px-5 py-2 mt-4">Book Now</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="mapWrapper h-100" data-aos="fade-left">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3405.0163330955584!2d73.1134639108524!3d31.413676074155614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x392269b9638bb4d7%3A0x5ed439c33fb64a6e!2sMain%20Street%20Cafe!5e0!3m2!1sen!2s!4v1756213353544!5m2!1sen!2s"
+                                style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade" class="ourMap"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End of Contact Section -->
+    </main>
+
+    <!-- Main Footer -->
+    <div class="menuFooter">
+        <div class="customContaier">
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-4 mb-4 mb-lg-0">
+                    <div data-aos="fade-right">
+                        <h1>Contact Us</h1>
+                        <p><i class="fa-solid fa-location-dot me-2"></i> Location</p>
+                        <p><i class="fa-solid fa-phone me-2"></i> Call +01 1234567890</p>
+                        <p><i class="fa-solid fa-envelope me-2"></i> demo@gmail.com</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4 mb-lg-0">
+                    <div class="ourMedia" data-aos="fade-up">
+                        <h1>Feane</h1>
+                        <p>
+                            Necessary, making this the first true generator on the Internet. It uses a dictionary of
+                            over 200 Latin words, combined with
+                        </p>
+                        <div class="footerIcons">
+                            <i class="fa-brands fa-facebook"></i>
+                            <i class="fa-brands fa-twitter"></i>
+                            <i class="fa-brands fa-linkedin-in"></i>
+                            <i class="fa-brands fa-instagram"></i>
+                            <i class="fa-brands fa-pinterest"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4 mb-lg-0">
+                    <div data-aos="fade-left">
+                        <h1>Opening Hours</h1>
+                        <p>Everyday</p>
+                        <p>10.00 Am -10.00 Pm</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End of Main Footer -->
+
+    <footer class="bg-dark py-2">
+        <div class="contaianer">
+            <div class="row">
+                <div class="col-12 text-center text-white">
+                    <p style="font-size: 1.4rem;">&copy; 2025 All Rights Reserved</p>
+                    <p style="font-size: 1.4rem;" class=" mb-0">&copy; Powered by Lahza</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+    <!-- Font Awosome JS -->
+    <script src="https://kit.fontawesome.com/dcf9a59743.js" crossorigin="anonymous"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
